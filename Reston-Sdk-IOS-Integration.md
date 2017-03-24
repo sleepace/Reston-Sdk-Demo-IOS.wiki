@@ -1,5 +1,5 @@
 ### Integration
-1. download/clone Reston-Sdk-IOS project
+1. download/clone Reston-Sdk-Demo-IOS project
 2. Import the RestOnBluetooth.framework into your project
 3. then add MobileCoreService.framework, SystemConfiguration.framework in the Link Binary with Libraries.
 
