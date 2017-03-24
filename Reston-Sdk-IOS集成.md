@@ -1,0 +1,8 @@
+### 集成
+1. 下载Reston-Sdk-IOS
+2. 将Reston-Sdk-IOS里的RestOnBluetooth.framework拖拽到你的工程
+3. 在Link Binary With Libraries添加 MobileCoreService.framework, SystemConfiguration.framework
+
+效果如下：
+
+![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_integrate_01.png)
