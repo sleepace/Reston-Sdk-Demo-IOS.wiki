@@ -36,7 +36,7 @@ SDK能提供的数据都在这个文件里，详细说明如下
 | MdWakeSleepPerc  | int  | 清醒百分比 | |
 | MdAverHeartRate  | int  | 平均心率  | |
 | MdAverBreathRate  | int  | 平均呼吸率 | |
-| MdFallasleepTime  |  int | 清醒-入睡所花时间  | |
+| MdFallasleepTime  |  int | 清醒到入睡所花时间  | |
 | MdWakeUpTime  | int  | 起床前的那段清醒时间  | |
 | MdLeaveBedCnt  | int  | 离床次数 | |
 | MdTurnOverCnt  | int  | 翻身次数  | |
@@ -63,6 +63,8 @@ SDK能提供的数据都在这个文件里，详细说明如下
 ## 需要计算得出的数据
 
 ### 睡着时间
+![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_02.png)
+
 睡着时间 = 开始时间 + 入睡时长
 
 以IOS为例：
@@ -73,6 +75,8 @@ NSTimeInterval fellAsleepTime = startTime + allSleepData.MdFallasleepTime.intege
 ```
 
 ### 清醒时间
+![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_03.png)
+
 清醒时间 = 开始时间 + 入睡时长 + 睡觉总时长
 
 以IOS为例：
