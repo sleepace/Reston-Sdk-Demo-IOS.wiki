@@ -16,7 +16,7 @@ SDK能提供的数据都在这个文件里，详细说明如下
 | sleepStateArray | int数组  | 睡眠等级数据<br>  0:清醒<br> 1:浅睡<br>  2:中睡<br>  3:深睡 | 用于绘制图表|
 | statusArray     | int数组 | 睡眠状态字段<br> 0:正常<br> 1:初始化状态<br> 2:呼吸暂停<br> 3:心跳暂停<br> 4:体动<br> 5:离床<br> 6:翻身<br>  |用于绘制图表 |
 | SleepCurveStr |  float数组 | 睡眠状态曲线<br>具体参考[如何画睡眠周期曲线](https://github.com/sleepace/Doc/wiki/%E5%A6%82%E4%BD%95%E7%94%BB%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF#sleepcycle_plot%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF) | 用于绘制图表 |
-| sleepCureStatusStr |  float数组 | 用户绘制图表<br>睡眠曲线中的各类状态<br>具体参考[如何画曲线状态标识](https://github.com/sleepace/Doc/wiki/%E5%A6%82%E4%BD%95%E7%94%BB%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF#sleepflag_array%E6%9B%B2%E7%BA%BF%E7%8A%B6%E6%80%81%E6%A0%87%E8%AF%86) | 用于绘制图表|
+| sleepCureStatusStr |  float数组 | 睡眠曲线中的各类状态<br>具体参考[如何画曲线状态标识](https://github.com/sleepace/Doc/wiki/%E5%A6%82%E4%BD%95%E7%94%BB%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF#sleepflag_array%E6%9B%B2%E7%BA%BF%E7%8A%B6%E6%80%81%E6%A0%87%E8%AF%86) | 用于绘制图表|
 | sleepScore  | int  |  睡眠分数 | |
 | startTime  |  long | 开始睡的Unix时间戳(timeIntervalSince1970)  | |
 | timezone  | int  |  时区([NSTimeZone systemTimeZone] secondsFromGMT]) | |
