@@ -9,47 +9,47 @@ RestonBluetooth.framework 包含:
 ## AllSleepData.h
 SDK能提供的数据都在这个文件里，详细说明如下
 
-| 字段  | 类型  | 说明 |
-|---|---|---|
-| breathRateArray | int数组  | 呼吸数据(一分钟一个数据) |
-| heartRateArray  |  int数组 | 心率数据(一分钟一个数据) |
-| sleepStateArray | int数组  |  睡眠等级数据<br>  0:清醒<br> 1:浅睡<br>  2:中睡<br>  3:深睡 |
-| statusArray     | int数组 | 睡眠状态字段<br> 0:正常<br> 1:初始化状态<br> 2:呼吸暂停<br> 3:心跳暂停<br> 4:体动<br> 5:离床<br> 6:翻身<br>  |
-| SleepCurveStr |  float数组 | 睡眠状态曲线<br>具体参考[如何画睡眠周期曲线](https://github.com/sleepace/Doc/wiki/%E5%A6%82%E4%BD%95%E7%94%BB%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF#sleepcycle_plot%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF) |
-| sleepCureStatusStr |  float数组 | 睡眠曲线中的各类状态<br>具体参考[如何画睡眠周期曲线](https://github.com/sleepace/Doc/wiki/%E5%A6%82%E4%BD%95%E7%94%BB%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF#sleepflag_array%E6%9B%B2%E7%BA%BF%E7%8A%B6%E6%80%81%E6%A0%87%E8%AF%86) |
-| sleepScore  | int  |  睡眠分数 |
-| startTime  |  long | 开始睡的Unix时间戳(timeIntervalSince1970)  |
-| timezone  |   |  时区([NSTimeZone systemTimeZone] secondsFromGMT]) |
-| date  |   |  开始睡觉的日期 |
-| duration  |   |  睡眠总时长(分钟) |
-| recordCount  |   |  总记录数(分钟) |
-| stopMode  |   |  结束方式<br>0: 正常结束<br>1: 自动结束<br>2: 强制结束(如:关机)<br>3: 错误结束(如:供电不足、系统异常) |
-| MdDeepSleepPerc  |   |  深睡眠占总睡眠百分比(整数) |
-| MdRemSleepPerc  |   |  中睡百分比 |
-| MdLightSleepPerc  |   | 浅睡百分比  |
-| MdWakeSleepPerc  |   | 清醒百分比 |
-| MdAverHeartRate  |   | 平均心率  |
-| MdAverBreathRate  |   | 平均呼吸率 |
-| MdFallasleepTime  |   | 清醒-入睡所花时间  |
-| MdWakeUpTime  |   | 起床前的那段清醒时间  |
-| MdLeaveBedCnt  |   | 离床次数 |
-| MdTurnOverCnt  |   | 翻身次数  |
-| MdBodyMoveCnt |   | 体动次数 |
-| MdHeartStopCnt |   | 心脏骤停次数 |
-| MdBreathStopCnt |   | 呼吸暂停次数 |
-| MdWakeAllTime |   | 清醒总时间 |
-| MdLightAllTime |   | 浅睡眠总时间 |
-| MdRemAllTime |   | 中睡眠总时间 |
-| MdDeepAllTime |   | 深睡眠总时间 |
-| MdWakeAllTimes |   | 清醒总次数（包含离床） |
-| MdBreathStopAllTime |   | 呼吸暂停总时长(单位S) |
-| MdHeartStopAllTime |   | 心跳暂停总时长(单位S) |
-| MdLeaveBedAllTime |   | 离床时间总时长(单位S) |
-| MdHeartRateMax |   | 最高心率 |
-| MdBreathRateMax |   | 最高呼吸率 |
-| MdHeartRateMin |   | 最低心率 |
-| MdBreathRateMin |   | 最低呼吸率 |
-| MdHeartRateHigthAllTime |   | 心率过速时长 |
-| MdHeartRateLowAllTime |   | 心率过缓时长 |
-| MdBreathRateHigthAllTime |   | 呼吸率过速时长 |
-| MdBreathRateLowAllTime |   | 呼吸率过缓时长 |
+| 字段  | 类型  | 说明 | 备注 |
+|---|---|---|---|
+| breathRateArray | int数组  | 呼吸数据(一分钟一个数据) | |
+| heartRateArray  |  int数组 | 心率数据(一分钟一个数据) | |
+| sleepStateArray | int数组  | 睡眠等级数据<br>  0:清醒<br> 1:浅睡<br>  2:中睡<br>  3:深睡 | 用于绘制图表|
+| statusArray     | int数组 | 睡眠状态字段<br> 0:正常<br> 1:初始化状态<br> 2:呼吸暂停<br> 3:心跳暂停<br> 4:体动<br> 5:离床<br> 6:翻身<br>  |用于绘制图表 |
+| SleepCurveStr |  float数组 | 睡眠状态曲线<br>具体参考[如何画睡眠周期曲线](https://github.com/sleepace/Doc/wiki/%E5%A6%82%E4%BD%95%E7%94%BB%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF#sleepcycle_plot%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF) | 用于绘制图表 |
+| sleepCureStatusStr |  float数组 | 用户绘制图表<br>睡眠曲线中的各类状态<br>具体参考[如何画睡眠周期曲线](https://github.com/sleepace/Doc/wiki/%E5%A6%82%E4%BD%95%E7%94%BB%E7%9D%A1%E7%9C%A0%E5%91%A8%E6%9C%9F%E6%9B%B2%E7%BA%BF#sleepflag_array%E6%9B%B2%E7%BA%BF%E7%8A%B6%E6%80%81%E6%A0%87%E8%AF%86) | 用于绘制图表|
+| sleepScore  | int  |  睡眠分数 | |
+| startTime  |  long | 开始睡的Unix时间戳(timeIntervalSince1970)  | |
+| timezone  | int  |  时区([NSTimeZone systemTimeZone] secondsFromGMT]) | |
+| date  | String  |  开始睡觉的日期 | |
+| duration  |  int |  睡眠总时长(分钟) | |
+| recordCount  |  int |  总记录数(分钟) | |
+| stopMode  |  int |  结束方式<br>0: 正常结束<br>1: 自动结束<br>2: 强制结束(如:关机)<br>3: 错误结束(如:供电不足、系统异常) | |
+| MdDeepSleepPerc  |  int |  深睡眠占总睡眠百分比(整数) | |
+| MdRemSleepPerc  | int  |  中睡百分比 | |
+| MdLightSleepPerc  | int  | 浅睡百分比  | |
+| MdWakeSleepPerc  | int  | 清醒百分比 | |
+| MdAverHeartRate  | int  | 平均心率  | |
+| MdAverBreathRate  | int  | 平均呼吸率 | |
+| MdFallasleepTime  |  int | 清醒-入睡所花时间  | |
+| MdWakeUpTime  | int  | 起床前的那段清醒时间  | |
+| MdLeaveBedCnt  | int  | 离床次数 | |
+| MdTurnOverCnt  | int  | 翻身次数  | |
+| MdBodyMoveCnt | int | 体动次数 | |
+| MdHeartStopCnt | int  | 心脏骤停次数 | |
+| MdBreathStopCnt | int  | 呼吸暂停次数 | |
+| MdWakeAllTime | int  | 清醒总时间 | |
+| MdLightAllTime |  int | 浅睡眠总时间 | |
+| MdRemAllTime | int  | 中睡眠总时间 | |
+| MdDeepAllTime | int  | 深睡眠总时间 | |
+| MdWakeAllTimes | int  | 清醒总次数（包含离床） | |
+| MdBreathStopAllTime | int  | 呼吸暂停总时长(单位S) | |
+| MdHeartStopAllTime | int  | 心跳暂停总时长(单位S) | |
+| MdLeaveBedAllTime | int  | 离床时间总时长(单位S) | |
+| MdHeartRateMax | int  | 最高心率 | |
+| MdBreathRateMax |  int | 最高呼吸率 | |
+| MdHeartRateMin | int  | 最低心率 | |
+| MdBreathRateMin | int  | 最低呼吸率 | |
+| MdHeartRateHigthAllTime | int  | 心率过速时长 | |
+| MdHeartRateLowAllTime |  int | 心率过缓时长 | |
+| MdBreathRateHigthAllTime | int  | 呼吸率过速时长 | |
+| MdBreathRateLowAllTime |  int | 呼吸率过缓时长 | |
