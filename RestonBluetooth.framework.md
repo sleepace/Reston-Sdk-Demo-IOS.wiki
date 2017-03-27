@@ -7,14 +7,18 @@ RestonBluetooth.framework 包含:
 ![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_01.png)
 
 ## AllSleepData.h
+SDK能提供的数据都在这个文件里，详细说明如下
+
 | 字段  | 类型  | 说明 |
 |---|---|---|
 | breathRateArray | int数组  | 呼吸数据(一分钟一个数据) |
 | heartRateArray  |  int数组 | 心率数据(一分钟一个数据) |
 | sleepStateArray | int数组  |  睡眠等级数据<br>  0:清醒<br> 1:浅睡<br>  2:中睡<br>  3:深睡 |
 | statusArray     | int数组 | 睡眠状态字段<br> 0:正常<br> 1:初始化状态<br> 2:呼吸暂停<br> 3:心跳暂停<br> 4:体动<br> 5:离床<br> 6:翻身<br>  |
+| SleepCurveStr |  float数组 | 睡眠状态曲线，具体参考[如何画睡眠周期曲线](如何画睡眠周期曲线) |
+| sleepCureStatusStr |  float数组 | 睡眠曲线中的各类状态 |
 | sleepScore  | int  |  睡眠分数 |
-| startTime  |   | 开始睡的Unix时间戳(timeIntervalSince1970)  |
+| startTime  |  long | 开始睡的Unix时间戳(timeIntervalSince1970)  |
 | timezone  |   |  时区([NSTimeZone systemTimeZone] secondsFromGMT]) |
 | date  |   |  开始睡觉的日期 |
 | duration  |   |  睡眠总时长(分钟) |
@@ -36,6 +40,16 @@ RestonBluetooth.framework 包含:
 | MdWakeAllTime |   | 清醒总时间 |
 | MdLightAllTime |   | 浅睡眠总时间 |
 | MdRemAllTime |   | 中睡眠总时间 |
-|  |   |  |
-|  |   |  |
-|  |   |  |
+| MdDeepAllTime |   | 深睡眠总时间 |
+| MdWakeAllTimes |   | 清醒总次数（包含离床） |
+| MdBreathStopAllTime |   | 呼吸暂停总时长(单位S) |
+| MdHeartStopAllTime |   | 心跳暂停总时长(单位S) |
+| MdLeaveBedAllTime |   | 离床时间总时长(单位S) |
+| MdHeartRateMax |   | 最高心率 |
+| MdBreathRateMax |   | 最高呼吸率 |
+| MdHeartRateMin |   | 最低心率 |
+| MdBreathRateMin |   | 最低呼吸率 |
+| MdHeartRateHigthAllTime |   | 心率过速时长 |
+| MdHeartRateLowAllTime |   | 心率过缓时长 |
+| MdBreathRateHigthAllTime |   | 呼吸率过速时长 |
+| MdBreathRateLowAllTime |   | 呼吸率过缓时长 |
