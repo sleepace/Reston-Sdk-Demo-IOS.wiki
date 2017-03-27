@@ -1,5 +1,8 @@
 * [介绍](#介绍)
-* [AllSleepData.h](#allsleepDatah)
+* [AllSleepData.h](#allsleepdatah)
+* [需要计算得出的数据](#需要计算得出的数据)
+  * [睡着时间](#睡着时间)
+  * [清醒时间](#清醒时间)
 
 ## 介绍
 RestonBluetooth.framework 包含:
@@ -56,3 +59,26 @@ SDK能提供的数据都在这个文件里，详细说明如下
 | MdHeartRateLowAllTime |  int | 心率过缓时长 | |
 | MdBreathRateHigthAllTime | int  | 呼吸率过速时长 | |
 | MdBreathRateLowAllTime |  int | 呼吸率过缓时长 | |
+
+## 需要计算得出的数据
+
+### 睡着时间
+睡着时间 = 开始时间 + 入睡时长
+
+以IOS为例：
+```objc
+NSTimeInterval startTime = allSleepData.startTime.integerValue;//上床时间
+NSTimeInterval fellAsleepTime = startTime + allSleepData.MdFallasleepTime.integerValue * 60;//入睡时间
+//fellAsleepTime是标准时间戳，再根据用户时区就可以换算成具体时间
+```
+
+### 清醒时间
+清醒时间 = 开始时间 + 入睡时长 + 睡觉总时长
+
+以IOS为例：
+```objc
+NSTimeInterval startTime = allSleepData.startTime.integerValue;//上床时间
+NSTimeInterval endTime = startTime + allSleepData.recordCount.integerValue * 60;//起床时间
+NSTimeInterval awakeTime = endTime - allSleepData.MdWakeUpTime.integerValue * 60;//醒来时间
+//awakeTime是标准时间戳，再根据用户时区就可以换算成具体时间
+```
