@@ -77,7 +77,7 @@ NSTimeInterval fellAsleepTime = startTime + allSleepData.MdFallasleepTime.intege
 ### 清醒时间
 ![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_03.png)
 
-清醒时间 = 开始时间 + 入睡时长 + 睡觉总时长
+清醒时间 = （开始时间 + 总记录数(分钟)）- 起床前的那段清醒时间
 
 以IOS为例：
 ```objc
