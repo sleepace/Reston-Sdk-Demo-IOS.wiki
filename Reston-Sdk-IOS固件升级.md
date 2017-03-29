@@ -3,9 +3,13 @@
 * [参数解释](#参数解释)
 * [Demo部分代码供参考](#demo部分代码供参考)
 
+***
+
 Demo的示例
 
 ![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_04.png)
+
+***
 
 ### 前置条件
 * 连接设备
