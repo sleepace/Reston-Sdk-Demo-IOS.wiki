@@ -6,3 +6,9 @@
 Like this：
 
 ![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_integrate_01.png)
+
+4. Setting: Other Linker Flags = -all_load
+
+Like this：
+
+![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_integrate_02.png)
