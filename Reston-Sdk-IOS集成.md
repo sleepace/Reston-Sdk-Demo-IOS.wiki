@@ -7,7 +7,7 @@
 
 ![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_integrate_01.png)
 
-4.配置Other Linker Flags = -all_load
+4. 配置Other Linker Flags = -all_load
 
 效果如下：
 
