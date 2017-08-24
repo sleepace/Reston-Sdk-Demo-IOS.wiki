@@ -5,8 +5,13 @@
 * [Demo部分代码供参考](#demo部分代码供参考)
 
 
+***
+
+
 ### 前置条件
 * 连接设备
+
+***
 
 ### 接口
 RestonBleHelper.h
@@ -27,6 +32,8 @@ RestonBleHelper.h
                         completion:(void (^)(void))completion;
 ```
 
+***
+
 ### 参数解释
 | 参数 | 说明 |
 | --- | --- |
@@ -36,6 +43,8 @@ RestonBleHelper.h
 | EachDataBlock   |  每下载一条数据都会回调一次,每次返回一条睡眠数据  |
 | completion   |  所有数据已下载完毕时回调  |
 
+***
+
 ### 睡眠数据说明
 Sleepace对睡眠报告有两种定义
 
@@ -44,6 +53,7 @@ Sleepace对睡眠报告有两种定义
 | 短报告 | < 3小时 | 无分数，无睡眠周期，无扣分项  |
 | 长报告 | >= 3小时 | |
 
+***
 
 ### Demo部分代码供参考
 ShowFuctionViewController.m
