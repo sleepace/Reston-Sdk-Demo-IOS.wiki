@@ -53,6 +53,8 @@ Sleepace对睡眠报告有两种定义
 | 短报告 | >= 10分钟 && < 3小时 | 无分数，无睡眠周期，无扣分项  |
 | 长报告 | >= 3小时 | |
 
+返回值[AllSleepData请查看文档](https://github.com/sleepace/Reston-Sdk-Demo-IOS/wiki/RestonBluetooth.framework#allsleepdatah)
+
 ***
 
 ### Demo部分代码供参考
